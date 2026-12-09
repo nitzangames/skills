@@ -1,0 +1,4 @@
+interface:
+  display_name: "Environment Builder"
+  short_description: "Build game locations or detail a whole world area by area"
+  default_prompt: "Use $environment-builder to dress this location and show it from the player's viewpoint."
