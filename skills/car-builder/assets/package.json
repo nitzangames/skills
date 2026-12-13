@@ -1,0 +1,15 @@
+{
+  "name": "car-builder-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bake": "node tools/bake.mjs && node tools/bake-lods.mjs src/car.js buildCar public/car public/visibility.bin",
+    "test": "node tools/check.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "1.3.0"
+  }
+}
