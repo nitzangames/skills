@@ -1,4 +1,4 @@
 interface:
   display_name: "Car Builder"
-  short_description: "Build a car from scratch or refine one in a game"
+  short_description: "Build game vehicles, compare photos and review race LODs"
   default_prompt: "Use $car-builder to create an original sports coupe in an empty folder and show me how to preview it."

@@ -2,12 +2,14 @@
 
 | Skill | Use it for |
 | --- | --- |
-| [Car Builder](skills/car-builder/SKILL.md) | Build an original 3D car from scratch, review it in a Three.js studio, or refine a vehicle in an existing game. |
+| [Car Builder](skills/car-builder/SKILL.md) | Build an original 3D car, compare a vehicle to photos, or check how it looks in a game. |
 | [Environment Builder](skills/environment-builder) | Build tracks and other game locations, with attention to terrain, landmarks, scenery, and lighting. |
 
 ## Car Builder
 
-[Download the standalone Car Builder ZIP](https://github.com/nitzangames/skills/releases/download/car-builder-v1.0.0/car-builder.zip) and extract the `car-builder` folder into your project's `.agents/skills/` directory. Use `~/.agents/skills/` to make it available to all your projects. This single skill includes the procedural builder, an editable coupe, lighting tools and a viewer for comparing showroom, race and distant meshes.
+[Download the standalone Car Builder ZIP](https://github.com/nitzangames/skills/releases/download/car-builder-v1.1.0/car-builder.zip) and extract the `car-builder` folder into your project's `.agents/skills/` directory. Use `~/.agents/skills/` to make it available to all your projects. This single skill includes the procedural builder, an editable coupe, lighting tools and a viewer for comparing showroom, race and distant meshes.
+
+For a real vehicle, follow the [photo research guide](skills/car-builder/references/photo-research.md) to match the variant and camera angle. The [visual review guide](skills/car-builder/references/visual-qa.md) covers side-by-side comparisons, driver fit, wheel contact and in-game checks for each vehicle, including special opponents.
 
 ![The example coupe in the standalone studio with Original, Race, Distant and Split controls](skills/car-builder/references/studio.png)
 
